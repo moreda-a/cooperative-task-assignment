@@ -22,7 +22,7 @@ public class PrimaMain {
 	private static boolean debug0 = false;// true;
 	public static boolean localSolver = false;
 	public static long[] timer;
-	public static long[] shitTimer = new long[100];
+	public static long[] phaseTimer = new long[100];
 	static int q = -1;
 	public static Queue<String> sque = new LinkedList<String>();
 
@@ -110,7 +110,7 @@ public class PrimaMain {
 	private static void run(Game game, Simulator simulator, TreeSolver treeSolver) {// O(pTI^2 + pIT^2 + pTIn^2)
 		// O(n^2I^2 + In^4)
 		for (int i = 0; i < 100; ++i) {
-			shitTimer[i] = 0;
+			phaseTimer[i] = 0;
 		}
 		game.init();
 		long startTimes = System.currentTimeMillis();
@@ -139,7 +139,7 @@ public class PrimaMain {
 		}
 		System.out.println("maxTime: " + maxx + " avgTime: " + avg);
 //		for (int i = 0; i < 20; ++i) {
-//			System.out.println("shitTimer " + i + " :" + shitTimer[i]);
+//			System.out.println("phaseTimer " + i + " :" + phaseTimer[i]);
 //		}
 		// TODO or value ?
 	}

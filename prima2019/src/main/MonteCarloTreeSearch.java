@@ -68,7 +68,7 @@ public class MonteCarloTreeSearch extends TreeSolver {
 			st.isInTree = true;
 			st.value = game.CreateZeroValue();
 		} else if (state.isNotTerminal()) {
-			System.out.println("---WTF---");
+			System.out.println("Expansion reached a nonterminal state already in the tree.");
 			// state = simulator.randomChild(state);
 			// states.put(state, new Value(0, 0));
 		}
