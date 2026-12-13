@@ -1,6 +1,6 @@
 # Cooperative task assignment with Monte Carlo tree search
 
-[ICCAR 2020 paper](https://doi.org/10.1109/ICCAR49639.2020.9108073) · [Extended preprint](https://arxiv.org/abs/1910.12062) · [Benchmark files](prima2019/input/testcase/prima/) · [Other pathfinding experiments](https://github.com/moreda-a/fmapf#related-repositories)
+[ICCAR 2020 paper](https://doi.org/10.1109/ICCAR49639.2020.9108073) · [Extended preprint](https://arxiv.org/abs/1910.12062) · [Benchmark files](prima2019/input/testcase/prima/) · [Other pathfinding experiments](https://github.com/moreda-a/multi-agent-pathfinding#related-repositories)
 
 Several agents start on a grid with an equal number of goals. Each agent can choose any unoccupied goal. If two agents head for the same one, both may lose time. How can they divide up the goals using only what they observe about one another?
 
@@ -66,7 +66,7 @@ Table I uses compact labels. The files separate the instance number with a hyphe
 
 ## Related work
 
-[MAPF](https://github.com/moreda-a/MAPF) includes an earlier task-assignment prototype. [fast-mapf](https://github.com/moreda-a/fast-mapf) contains the single-instance driver. [fmapf](https://github.com/moreda-a/fmapf) uses scenarios with a specified goal for each agent.
+[The Numberlink project](https://github.com/moreda-a/numberlink-mcts) includes an earlier task-assignment prototype. [The single-grid driver](https://github.com/moreda-a/single-grid-mcts) runs one case at a time. [The pathfinding project](https://github.com/moreda-a/multi-agent-pathfinding) uses scenarios with a specified goal for each agent.
 
 ## Citation
 
